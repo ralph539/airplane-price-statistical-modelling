@@ -1,0 +1,10 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Generated figure folders
+code/figures_q*/
+
+# OS
+.DS_Store
